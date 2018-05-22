@@ -45,7 +45,7 @@ The textures will still not work yet though! For it to begin working, you have t
 
 And thus, that's sorted, you now know how to add textures to work in the game, and you may see the changes of your work, don't forget to turn off Save new textures so you don't overload with dumped textures!
 
-There are a few rules that apply to these things that are worth noting:
+**There are a few rules that apply to these things that are worth noting:**
 
 * Do not mess with the texture transparency if it has any, [or you may risk breaking it in-game too.](https://i.imgur.com/kEKL22z.png)
 * Do not change the aspect ratio, shape or form of the texture, if it looks weird, keep it like it. It's how it works. If you're gonna scale/make it bigger, DO NOT CHANGE THE ASPECT RATIO.
