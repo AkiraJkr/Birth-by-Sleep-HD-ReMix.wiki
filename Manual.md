@@ -47,7 +47,7 @@ And thus, that's sorted, you now know how to add textures to work in the game, a
 
 There are a few rules that apply to these things that are worth noting:
 
--Do not mess with the texture transparency if it has any, [or you may risk breaking it in-game too.](https://i.imgur.com/kEKL22z.png)
--Do not change the aspect ratio, shape or form of the texture, if it looks weird, keep it like it. It's how it works. If you're gonna scale/make it bigger, DO NOT CHANGE THE ASPECT RATIO.
+* Do not mess with the texture transparency if it has any, [or you may risk breaking it in-game too.](https://i.imgur.com/kEKL22z.png)
+* Do not change the aspect ratio, shape or form of the texture, if it looks weird, keep it like it. It's how it works. If you're gonna scale/make it bigger, DO NOT CHANGE THE ASPECT RATIO.
 
 3. Now that you made the changes, you wanna push them to GitHub, simply open Git GUI, if the files you've changed/added are not listed in **Unstaged Changes**, do a Rescan. Once that's done, click Stage Changed, and write a message or something about what was changed, or something similar. And to be done with this, **Commit** your changes and succesfully push them to the master branch, and you're done! Changes are avaiable to download and test!
