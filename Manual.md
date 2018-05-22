@@ -19,9 +19,9 @@ I will only permit commits that add new textures to be pushed once they're prope
 
 You'll want to click on Clone Existing Repository so you can download this repo to your computer with all of it's contents. You'll be presented with two things, once you set them, you are done, and you can start adding things.
 
-Source Location: This is basically the link of the repository you'll clone. Just take it. Easy.
+**Source Location:** This is basically the link of the repository you'll clone. Just take it. Easy.
 
-Target Directory: Where you want to drop all of the contents in the repo. In the case of this repository, you'll want to go to the PSP/TEXTURES folder and make the game's folder with it's ID, and use it as the source location.
+**Target Directory:** Where you want to drop all of the contents in the repo. In the case of this repository, you'll want to go to the PSP/TEXTURES folder and make the game's folder with it's ID, and use it as the source location.
 
 Once that's done, you'll have it begin download, and then, it's all there, ready to work with.
 
@@ -36,6 +36,7 @@ _"But hey, this texture still refuses to stay changed once they reappear or are 
  But there's nothing wrong in that texture, you ask. Well, that's because I got rid of the texture, but that's not enough, you may notice it starts not working COMPLETELY after you remove the weirdness. That's because you also have to remove the last 8 ceros of the texture's name.
 
 In the end, it may look like something similar to this:
+
 0000000048406c2000000000
 
 The textures will still not work yet though! For it to begin working, you have to input the path where that can be found, and meanwhile, you can also rename it. You only have to input the path INSIDE the folder of the game's textures, plus include the texture name. For example...
