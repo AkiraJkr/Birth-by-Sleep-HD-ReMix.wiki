@@ -1,17 +1,20 @@
 The manual from learning how to contribute to the project, to the rules of it! It'll be kept short and simple, since it's only a one page thing!
 
 
-Section 1: GitHub Rules
+# Section 1: GitHub Rules
 
 Anyone is able to contribute to this project, the only catch is whether or not you can contribute, if you know how to contribute and are certain you will not mess up in a commit.
 
 I will only permit commits that add new textures to be pushed once they're properly implemented and tested.
 
-Section 2: Learning how to not be a Git Dummy, Part 1
+**You can join the project by simply contacting my Discord. AkiraJkr#6764**
+
+# Section 2: Learning how to not be a Git Dummy, Part 1
 
 1. Firstly, of course you'll need a Git software, it's the basics if you're working on GitHub with things. You can get one software here: https://gitforwindows.org/
 
 2. Now that you finally have it, you're probably wondering what you have to start. First, you gotta start the GUI. You'll be greeted with a window similar to this. Probably not at the first start, but you may.
+
 ![Ayyyy, image here](https://i.imgur.com/aUvz9yb.png)
 
 You'll want to click on Clone Existing Repository so you can download this repo to your computer with all of it's contents. You'll be presented with two things, once you set them, you are done, and you can start adding things.
@@ -22,7 +25,7 @@ Target Directory: Where you want to drop all of the contents in the repo. In the
 
 Once that's done, you'll have it begin download, and then, it's all there, ready to work with.
 
-Section 3: Learning how to not be a Git Dummy, Part 2
+# Section 3: Learning how to not be a Git Dummy, Part 2
 
 1. Now it's time to start working! I bet you're eager to add textures, but not yet! Firstly, there is something important to do it doesn't work by simply copy and pasting the contents. Firstly, you go in-game, reach the section with the textures you want to modify, if it's not already in the folder, by enabling the Save new textures on the Developer Tools, they'll get dumped in a folder called new. Take those dumped textures to the rightful category, or create a new one if there's not a proper one.
 
