@@ -1,5 +1,7 @@
 The manual from learning how to contribute to the project, to the rules of it! It'll be kept short and simple, since it's only a one page thing!
 
+If you are only here to learn how to create your own texture pack, skip to section 2!
+
 
 # Section 1: GitHub Rules
 
@@ -25,7 +27,11 @@ You'll want to click on Clone Existing Repository so you can download this repo 
 
 Once that's done, you'll have it begin download, and then, it's all there, ready to work with.
 
-# Section 3: Learning how to not be a Git Dummy, Part 2
+# Section 3: Learning how to not be a Git Dummy, Part Novices
+
+So, you're still confused about how Git GUI works, and want a faster way to work with it? Download TortoiseGit! After you're done downloading and installing, make sure you open it's settings(Just right-click any file you see, TortoiseGit/Settings) then go to the Icon Overlays category, and in Status Cache, select None. That way, your performance won't be degrading while using and NOT using TortoiseGit.
+
+# Section 4: Learning how to not be a Git Dummy, Part 2
 
 1. Now it's time to start working! I bet you're eager to add textures, but not yet! Firstly, there is something important to do it doesn't work by simply copy and pasting the contents. Firstly, you go in-game, reach the section with the textures you want to modify, if it's not already in the folder, by enabling the Save new textures on the Developer Tools, they'll get dumped in a folder called new. Take those dumped textures to the rightful category, or create a new one if there's not a proper one. EX: Weapons/Guns or Weapons/Melee, etc.
 
@@ -51,3 +57,7 @@ And thus, that's sorted, you now know how to add textures to work in the game, a
 * Do not change the aspect ratio, shape or form of the texture, if it looks weird, keep it like it. It's how it works. If you're gonna scale/make it bigger, DO NOT CHANGE THE ASPECT RATIO.
 
 3. Now that you made the changes, you wanna push them to GitHub, simply open Git GUI, if the files you've changed/added are not listed in **Unstaged Changes**, do a Rescan. Once that's done, click Stage Changed, and write a message or something about what was changed, or something similar. And to be done with this, **Commit** your changes and succesfully push them to the master branch, and you're done! Changes are avaiable to download and test!
+
+# Important Notes
+
+Every game is different and works differently. Learn more about texture replacement by yourself, some games may behave badly with a hash method, some may don't. For others, it may be optimal. It all depends on YOUR attempt on learning.
