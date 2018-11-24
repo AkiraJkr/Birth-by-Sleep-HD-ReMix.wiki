@@ -27,9 +27,9 @@ Once that's done, you'll have it begin download, and then, it's all there, ready
 
 # Section 3: Learning how to not be a Git Dummy, Part 2
 
-1. Now it's time to start working! I bet you're eager to add textures, but not yet! Firstly, there is something important to do it doesn't work by simply copy and pasting the contents. Firstly, you go in-game, reach the section with the textures you want to modify, if it's not already in the folder, by enabling the Save new textures on the Developer Tools, they'll get dumped in a folder called new. Take those dumped textures to the rightful category, or create a new one if there's not a proper one.
+1. Now it's time to start working! I bet you're eager to add textures, but not yet! Firstly, there is something important to do it doesn't work by simply copy and pasting the contents. Firstly, you go in-game, reach the section with the textures you want to modify, if it's not already in the folder, by enabling the Save new textures on the Developer Tools, they'll get dumped in a folder called new. Take those dumped textures to the rightful category, or create a new one if there's not a proper one. EX: Weapons/Guns or Weapons/Melee, etc.
 
-2. Now, you may notice it has a bunch of weird numbers, correct? The correct procedure is copying these numbers and adding them to the .ini, properly sorted of course. A recommended course of action after that is getting rid of the first 8 numbers by adding 8 ceros. That way, the textures are able to load whenever they appear and reappear.
+2. Now, you may notice it has a bunch of weird numbers as the name of the files, correct? The correct procedure is copying these numbers and adding them to the .ini, properly sorted of course. A recommended course of action after that is getting rid of the first 8 numbers by adding 8 ceros. That way, the textures are able to load whenever they appear and reappear.
 
 _"But hey, this texture still refuses to stay changed once they reappear or are modified!"_
  The scenario for this comes when the texture has a CLUT, to identify a CLUT, you just have to find a bunch of random scrabbled things around the real thing that gets changed in-game, for example in a texture like [this.](https://i.imgur.com/IdAShRz.png) 
