@@ -1,6 +1,6 @@
 # Finding out your Game Version
 
-If you don't know which version of the game yours is somehow, you can click/tap and hold on it's icon, and you can see it:
+If you don't know which is the version of your game somehow, you can click/tap and hold on it's icon, and you can see it:
 <br>![Screenshot of PPSSPP in action](https://i.imgur.com/aYNfWyD.png)
 
 ![Game Icon](https://i.imgur.com/mljiV9A.png)
