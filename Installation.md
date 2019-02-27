@@ -35,7 +35,7 @@ Please delete the folder before updating or it may cause errors.
 
 <br>Before you proceed, make a backup of your game before doing so!
 
-<br>**1** - Go to Textures/TexturePackFolder/ULJM05775/Patches, and open the Aqua Model folder.
+<br>**1** - Go to Textures/ULJM05775/Patches, and open the Aqua Model folder.
 
 **2** - Open xdeltaUI.exe, and do the following:
 <br>![Should be a window of xdelta here instead of this text.](https://i.imgur.com/zyNNrKW.png)
