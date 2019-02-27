@@ -27,3 +27,17 @@ In the end, it should look like this for example: PSP/TEXTURES/GameVersion/Textu
 
 
 Please delete the folder before updating or it may cause errors.
+
+# Installing the Patch
+
+![Game Icon](https://i.imgur.com/mljiV9A.png)
+<br>**WARNING: THIS IS ONLY COMPATIBLE WITH THE ENGLISH PATCH VER. DO NOT COME AT ME FOR SUPPORT IF YOU DON'T HAVE IT.**
+
+<br>Before you proceed, make a backup of your game before doing so!
+
+<br>**1** - Go to Textures/TexturePackFolder/ULJM05775/Patches, and open the Aqua Model folder.
+
+**2** - Open xdeltaUI.exe, and do the following:
+<br>![Should be a window of xdelta here instead of this text.](https://i.imgur.com/zyNNrKW.png)
+
+**3** - Now just open your patched copy on PPSSPP, and enjoy!
