@@ -12,7 +12,9 @@ Stable Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/
 ### ===Warning===
 These mirrors do not contain Patches/Optional folder to save space. You'll have to manually download or use Git to *update* your folder if you want them. I will NOT teach how.
 <br>
-<br>**Recommended Downloads**
+<br>**Recommended Download**
 <br>Zippyshare: https://www75.zippyshare.com/v/CxR8rmUY/file.html
+
+<br>**Others**
 <br>MEGA: https://mega.nz/#!A1gV3QCI!lBgCQRO0Jitk8yKv9beh3qhyM7EBAAzdVNF0zBAskCU
 <br>Mediafire: http://www.mediafire.com/file/x8k2ntm1rn0ncu7/ULJM05775.7z/file
