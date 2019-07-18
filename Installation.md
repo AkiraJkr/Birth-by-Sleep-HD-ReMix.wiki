@@ -1,6 +1,8 @@
 # Finding out your Game Version
 
-If you don't know which is the version of your game somehow, you can click/tap and hold on it's icon, and you can see it:
+### **PS: This is not necessary if you're installing with [v1.5.1's new method of installation.](https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/wiki/Installation/_edit#v151-update) Skip to it instead.**
+
+<br>If you don't know which is the version of your game somehow, you can click/tap and hold on it's icon, and you can see it:
 <br>![Screenshot of PPSSPP in action](https://i.imgur.com/aYNfWyD.png)
 
 ![Game Icon](https://i.imgur.com/mljiV9A.png)
@@ -41,3 +43,16 @@ Please delete the folder before updating or it may cause errors.
 <br>![Should be a window of xdelta here instead of this text.](https://i.imgur.com/zyNNrKW.png)
 
 **3** - Now just open your patched copy on PPSSPP, and enjoy!
+
+# v1.5.1 Update
+
+<br>Installing the texture pack is way simpler now.
+
+<br>Start the Kingdom Hearts Birth by Sleep game at least once, and return to the main menu on PPSSPP.
+
+<br>Then after that, drag the .zip file you've downloaded into the PPSSPP window.
+
+<br>Done!
+
+
+<br>This is not possible on Android.
