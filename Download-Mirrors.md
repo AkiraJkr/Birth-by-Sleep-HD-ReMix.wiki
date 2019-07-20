@@ -8,7 +8,7 @@ Stable Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/
 <br>Nightly Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/ 
 <br>Nightly Version Download: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/archive/master.zip
 
-# Mirrors(Official)
+# Mirrors(Official)[1.5.0]
 ### ===Warning===
 These mirrors do not contain Patches/Optional folder to save space. You'll have to manually download or use Git to *update* your folder if you want them. I will NOT teach how.
 <br>
