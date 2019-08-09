@@ -1,6 +1,6 @@
 # Finding out your Game Version
 
-### **PS: This is not necessary if you're installing with [v1.5.1's new method of installation.](https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/wiki/Installation#v151-update) Skip to it instead. You still have to install the Aqua patch yourself.**
+### **PS: This is not necessary if you're installing with [v1.5.1's new method of installation.](https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/wiki/Installation#v151-update) Skip to it instead. You still have to install the [Aqua model patch](https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/wiki/Installation#installing-the-aquas-model-patch) yourself.**
 
 <br>If you don't know which is the version of your game somehow, you can click/tap and hold on it's icon, and you can see it:
 <br>![Screenshot of PPSSPP in action](https://i.imgur.com/aYNfWyD.png)
