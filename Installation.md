@@ -30,7 +30,7 @@ In the end, it should look like this for example: PSP/TEXTURES/GameVersion/Textu
 
 Please delete the folder before updating or it may cause errors.
 
-# Installing the Patch
+# Installing the Aqua's model Patch
 
 ![Game Icon](https://i.imgur.com/mljiV9A.png)
 <br>**WARNING: THIS IS ONLY COMPATIBLE WITH THE ENGLISH PATCH VER. DO NOT COME AT ME FOR SUPPORT IF YOU DON'T HAVE IT.**
