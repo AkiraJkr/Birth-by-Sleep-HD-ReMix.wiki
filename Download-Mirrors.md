@@ -2,11 +2,11 @@ Make sure you've read [this page](https://github.com/AkiraJkr/Birth-by-Sleep-HD-
 
 # GitHub Downloads(Always updated)
 Stable Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/ 
-<br>Stable Version Download: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/archive/master.zip
+<br>Stable Version **Download**: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/archive/master.zip
 
 
 <br>Nightly Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/ 
-<br>Nightly Version Download: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/archive/master.zip
+<br>Nightly Version **Download**: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/archive/master.zip
 
 # Mirrors(Official)[1.5.0]
 ### ===Warning===
