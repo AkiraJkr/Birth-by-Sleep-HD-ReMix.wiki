@@ -46,7 +46,7 @@ Please delete the folder before updating or it may cause errors.
 
 # v1.5.1 Update
 
-PS: PPSSPP version v1.8.0-442 or higher is required to do this.
+_**PS: PPSSPP version v1.8.0-442 or higher is required to do this.**_
 
 <br>Installing the texture pack is way simpler now.
 
