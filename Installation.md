@@ -46,6 +46,8 @@ Please delete the folder before updating or it may cause errors.
 
 # v1.5.1 Update
 
+PS: PPSSPP version v1.8.0-442 or higher is required to do this.
+
 <br>Installing the texture pack is way simpler now.
 
 <br>Start the Kingdom Hearts Birth by Sleep game at least once, and return to the main menu on PPSSPP.
