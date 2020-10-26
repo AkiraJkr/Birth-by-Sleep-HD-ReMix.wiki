@@ -44,6 +44,8 @@ Please delete the folder before updating or it may cause errors.
 
 **3** - Now just open your patched copy on PPSSPP, and enjoy!
 
+**PS: If for some reason, you cannot apply the Aqua patch, download [Delta Patcher](https://www.romhacking.net/utilities/704/), open the program and follow the same steps as last time, however, before you click Apply Patch, click the Gear ⚙ button and disable Checksum validation.**
+
 # v1.5.1 Update
 
 _**PS: PPSSPP version v1.8.0-442 or higher is required to do this.**_
