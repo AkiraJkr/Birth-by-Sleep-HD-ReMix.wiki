@@ -60,3 +60,5 @@ _**PS: PPSSPP version v1.8.0-442 or higher is required to do this.**_
 
 
 <br>This is not possible on Android.
+
+<br> If you cannot do this, fallback to installing like normal.
