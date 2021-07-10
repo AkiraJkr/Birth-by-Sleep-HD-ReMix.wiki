@@ -17,9 +17,9 @@
 **1** - To install, first download the texture pack(Links on the main page), then go to:
 
 
-Windows .zip/Compressed/Git version: PPSSPPDir\memstick\PSP\TEXTURES
-Windows Installer version: My Documents\PSP\TEXTURES
-Android: PSP
+<br>Windows .zip/Compressed/Git version: PPSSPPDir\memstick\PSP\TEXTURES
+<br>Windows Installer version: My Documents\PSP\TEXTURES
+<br>Android: PSP
 
 <br>**2** - **If the TEXTURES folder doesn't exist, create it,** then AFTER, create either a ULJM05775/ULES01441/ULUS10505 folder[(depends on your game's version)](https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/wiki/Installation#finding-out-your-game-version), and then drag'n'drop all of the contents **INSIDE** Birth-by-Sleep-HD-ReMix-master on the new folder.
 
