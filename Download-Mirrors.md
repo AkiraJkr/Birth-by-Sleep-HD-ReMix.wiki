@@ -7,7 +7,7 @@ Stable Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix/
 
 <br>Nightly Source: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/ 
 <br>Nightly Version **Download**: https://github.com/AkiraJkr/Birth-by-Sleep-HD-ReMix-Nightly/archive/master.zip
-# Mirrors(Official)[Latest]
+# Mirrors(Official)[Latest Stable]
 
 Everything is included in this mirror, including the patches and optionals. Have fun.
 Gamebanana: https://gamebanana.com/mods/319897
